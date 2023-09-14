@@ -10,7 +10,5 @@ An example of how one of these could look is:
 
     git checkout -b "#p/1-create_example_branch"
 
-jpodj
-
 
 
