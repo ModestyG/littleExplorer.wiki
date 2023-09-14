@@ -3,6 +3,8 @@ If the branch is only an implementation of a design or idea task with no new cod
 
 If the branch is only meant for maintenance of code structure (e.g. renaming variables, moving code blocks around, or placing comments) it should be formatted as such: #m/`<hacknPlan task nr>`-`<hacknPlan_task_name>`
 
+All other branches should be formatted as such:
+#p/`<hacknPlan task nr>`-`<hacknPlan_task_name>`
 
 An example of how one of these could look is:
 
