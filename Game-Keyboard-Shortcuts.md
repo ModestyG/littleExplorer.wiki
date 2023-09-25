@@ -1,13 +1,13 @@
 # Keyboard Shortcuts
 ## Universal
 
-`m` / `w` : Main Page
+`q` : Main Page
 
-`c` / `q` : Character Page
+`w` : Character Page
 
-`i` / `e` : Inventory Page
+`e` : Inventory Page
 
-`m` / `q` : Magic Page
+`r` : Magic Page
 
 ## Main
 `ctrl+f` : Open chest
