@@ -1,6 +1,8 @@
 # Keyboard Shortcuts
 ## Universal
 
+`m` / `w` : Main Page
+
 `c` / `q` : Character Page
 
 `i` / `e` : Inventory Page
