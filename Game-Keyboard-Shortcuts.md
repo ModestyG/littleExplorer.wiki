@@ -22,8 +22,11 @@
 
 ## Fight
 `ctrl+a` : Attack
+
 `ctrl+w` : Move
+
 `ctrl+m` : Magic
+
 `space` : End Turn
 
 
