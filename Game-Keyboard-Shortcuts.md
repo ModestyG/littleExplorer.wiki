@@ -21,12 +21,15 @@
 `ctrl+b` / `ctrl+4` : Back
 
 ## Fight
-`ctrl+a`/`ctrl+q`: Attack
+`ctrl+a`/`ctrl+q` : Attack
 
 `ctrl+w` : Move
 
 `ctrl+m`/`ctrl+e` : Magic
 
 `space` : End Turn
+
+`space` : Continue
+
 
 
