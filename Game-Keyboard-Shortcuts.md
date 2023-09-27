@@ -12,6 +12,8 @@
 ## Main
 `ctrl+f` : Open chest
 
+`space` : Take all
+
 `ctrl+1` : Door 1
 
 `ctrl+2` : Door 2
