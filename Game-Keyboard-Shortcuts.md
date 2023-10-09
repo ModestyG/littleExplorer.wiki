@@ -31,7 +31,5 @@
 
 `space` : End Turn
 
-`space` : Continue
-
 
 
