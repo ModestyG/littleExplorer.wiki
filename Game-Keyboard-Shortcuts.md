@@ -33,6 +33,7 @@
 
 ### Movement
 `arrows` : Move 1 Space
+
 `ctrl+w` : Cancel Movement
 
 
