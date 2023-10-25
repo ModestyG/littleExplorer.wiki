@@ -1,5 +1,6 @@
 If the branch is only an implementation of a design or idea task with no new code it should be formatted as such:
 #i/`<hacknPlan task nr>`-`<hacknPlan_task_name>`
+
 Alternatively, it could look like this if there is no task number:
 #i/`<branch_description>`
 
